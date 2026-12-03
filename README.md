@@ -39,6 +39,9 @@ Practice code and notes from learning JavaScript, TypeScript and Playwright for 
 | [30_TypeScript](30_TypeScript/) | TypeScript basics | A first typed TypeScript example and generated JavaScript |
 | [31_TypeScript](31_TypeScript/) | TypeScript fundamentals | Variable types and typed function examples |
 | [32_Abstraction_OOPs](32_Abstraction_OOPs/) | TypeScript interfaces and enums | Interfaces for objects, API responses, functions, and test hooks; readonly properties; implementing interfaces in classes; and enums for environments and browsers |
+| [33_OOPs_Generic](33_OOPs_Generic/) | TypeScript generics | Generic functions and classes for reusable, type-safe test data and API responses |
+| [34_private_public_protected](34_private_public_protected/) | TypeScript access modifiers | `public`, `private`, and `protected` members, page-object examples, and readonly configuration |
+| [35_TS_Abstract_Class](35_TS_Abstract_Class/) | Abstract classes | Defining a shared abstract test class and implementing test lifecycle methods |
 
 Files named `*_IQ.js` are interview-question exercises.
 
